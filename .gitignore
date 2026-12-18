@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local training datasets
+data/
+
+# macOS metadata and backup files
+.DS_Store
+*.bak
+
+# Local training datasets
+/data/*.csv
+
+# Locally trained machine learning models
+models/*.joblib
